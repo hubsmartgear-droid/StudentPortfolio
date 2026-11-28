@@ -1,0 +1,9 @@
+Title:
+Profile Information File
+
+Name: Muhammad Ali Khan
+Registration Number: 24-SE-58
+Department: Software Engineering
+
+Description:
+Created a new profile file for student details.
